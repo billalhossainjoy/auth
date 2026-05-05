@@ -1,0 +1,28 @@
+
+@model Auth.Dto.LoginDto
+
+
+<h1>Login</h1>
+<div>
+    <div>
+        <div>
+            <form action="Register" method="post">
+                <div>
+                    <label asp-for="UserName"></label>
+                    <input type="text" asp-for="UserName" class="form-control"/>
+                    <span asp-validation-for="UserName"></span>
+                </div>
+                <div>
+                    <label asp-for="Password"></label>
+                    <input type="text" asp-for="Password" class="form-control"/>
+                    <span asp-validation-for="Password"></span>
+                </div>
+                
+                <div>
+                    <input type="submit" class="btn btn-primary"/>
+                </div>
+                
+            </form>
+        </div>
+    </div>
+</div>
