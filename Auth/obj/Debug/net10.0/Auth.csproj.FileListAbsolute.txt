@@ -223,3 +223,4 @@ C:\Users\billa\RiderProjects\Auth\Auth\obj\Debug\net10.0\Auth.pdb
 C:\Users\billa\RiderProjects\Auth\Auth\obj\Debug\net10.0\Auth.genruntimeconfig.cache
 C:\Users\billa\RiderProjects\Auth\Auth\obj\Debug\net10.0\ref\Auth.dll
 C:\Users\billa\RiderProjects\Auth\Auth\bin\Debug\net10.0\BCrypt.Net-Next.dll
+C:\Users\billa\RiderProjects\Auth\Auth\obj\Debug\net10.0\Auth.sourcelink.json

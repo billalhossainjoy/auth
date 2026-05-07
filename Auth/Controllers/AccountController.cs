@@ -42,10 +42,10 @@ public class AccountController(AppDbContext db): Controller
        {
            if (user.Roles == "Admin")
            {
-               return RedirectToAction();
+               return RedirectToAction("AdminDashboard", "Admin");
            } else if (user.Roles == "Admin")
            {
-               return RedirectToAction();
+               return RedirectToAction("UserDashboard", "User");
            }
        }
        
